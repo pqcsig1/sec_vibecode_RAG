@@ -1,6 +1,6 @@
 # Pinned minimal deps for local RAG (avoid vulnerable/uncommon packages)
 streamlit==1.36.0
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 langchain==0.2.11
 langchain-community==0.2.10
 chromadb==0.5.5
